@@ -1,0 +1,16 @@
+title: HomeLabAdvice
+description: Practical advice for home servers, self-hosting, local AI, and family IT.
+url: "https://homelabadvice.com"
+baseurl: ""
+
+remote_theme: mmistakes/minimal-mistakes
+
+plugins:
+  - jekyll-include-cache
+
+author:
+  name: HomeLabAdvice
+
+minimal_mistakes_skin: dark
+
+search: true
