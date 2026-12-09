@@ -1,10 +1,14 @@
-# Contact HomeLab Advice
+---
+title: "Contact Us"
+permalink: /contact/
+---
+# Contact Homelab Advice
 
 Have a question about a project, a workshop, or an article? We’re here to help. Send us an email and tell us what you’re working on.
 
 ## Email us
 
-**[hello@homelabadvice.com](mailto:hello@homelabadvice.com)**
+**[homelabadvice@gmail.com](mailto:homelabadvice@gmail.com)**
 
 Please include:
 
@@ -44,5 +48,5 @@ Yes. Email us with a summary of your proposal, audience fit, and preferred timel
 ---
 
 **Ready to get started?**  
-[Send us a message →](mailto:hello@homelabadvice.com?subject=HomeLab%20Advice%20Inquiry)
+[Send us a message →](mailto:homelabadvice@gmail.com?subject=HomeLab%20Advice%20Inquiry)
 
