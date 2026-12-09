@@ -12,6 +12,7 @@ remote_theme: "mmistakes/minimal-mistakes"
 plugins:
   - jekyll-include-cache
   - jekyll-feed
+  - jekyll-sitemap
 
 author:
   name: "Homelab Advice"
