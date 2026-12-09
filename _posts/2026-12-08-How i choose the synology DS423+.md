@@ -2,6 +2,9 @@
 layout: post
 title: "How I Chose the Synology DS423+"
 date: 2026-12-08
+categories: 
+- nas
+- synology
 ---
 
 ## No subscriptions, more ownership
@@ -30,6 +33,5 @@ For us, the trade-off is worthwhile. The Synology DS423+ is a capable, flexible 
 <figure>
   <img src="{{ '/assets/images/synologynas423+.png' | relative_url }}"
        alt="Synology DS423+ NAS"
-       width="600"
-       style="max-width: 100%; height: auto;">
+      width="600">
 </figure>
