@@ -27,7 +27,9 @@ I also appreciate having one place to manage our digital household. Instead of s
 A NAS is not completely hands-off. There is an upfront cost for the hardware and drives, plus some time spent setting it up and maintaining it. You should also plan for backups and configure security carefully, especially before enabling remote access.
 
 For us, the trade-off is worthwhile. The Synology DS423+ is a capable, flexible desktop NAS that helps us bring back ownership of our family content, manage it with privacy in mind, and avoid making another recurring storage subscription part of the plan.
-<img src="{{ '/assets/images/synologynas423+.png' | relative_url }}"
-     alt="Synology DS423+ NAS"
-     width="600"
-     style="max-width: 100%; height: auto;">
+<figure>
+  <img src="{{ '/assets/images/synologynas423+.png' | relative_url }}"
+       alt="Synology DS423+ NAS"
+       width="600"
+       style="max-width: 100%; height: auto;">
+</figure>
