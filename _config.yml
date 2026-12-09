@@ -17,6 +17,8 @@ plugins:
 author:
   name: "Homelab Advice"
 
+og_image: "/assets/images/haprofilepic.png"
+
 minimal_mistakes_skin: "dark"
 
 search: true
