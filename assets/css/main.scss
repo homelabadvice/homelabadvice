@@ -1,49 +1,25 @@
----
----
+/* HomeLabAdvice Main CSS */
 
-@import "minimal-mistakes";
-
-
-/* HomeLabAdvice Custom Styles */
-
-/* Brand Colors */
 :root {
   --ha-teal: #14e5c5;
-  --ha-black: #0f1117;
-  --ha-dark: #1b2230;
 }
 
-/* Links */
-a {
-  color: var(--ha-teal);
-}
-
-a:hover {
-  opacity: 0.8;
-}
-
-/* Headers */
-.page__title,
-.archive__item-title {
-  font-weight: 700;
-}
-
-/* Post Content */
 .page__content {
   line-height: 1.8;
 }
 
-/* Code Blocks */
-pre {
-  border-radius: 8px;
-}
-
-/* Images */
 .page__content img {
   border-radius: 8px;
 }
 
-/* Contact Page Email Link */
-.page__content a[href^="mailto"] {
-  font-weight: bold;
+.archive__item-title {
+  font-weight: 600;
+}
+
+.notice-card {
+  background: #1b2230;
+  border-left: 4px solid #14e5c5;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
 }
