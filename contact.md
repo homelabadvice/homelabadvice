@@ -1,12 +1,12 @@
 ---
-title: "Contact Us"
+title: "Contact Page"
 permalink: /contact/
 ---
 # Contact Homelab Advice
 
-Have a question about a project, a workshop, or an article? We’re here to help. Send us an email and tell us what you’re working on.
+Have a question about a project, a workshop, or a blog post?
 
-## Email us
+## Email me
 
 **[homelabadvice@gmail.com](mailto:homelabadvice@gmail.com)**
 
@@ -17,9 +17,7 @@ Please include:
 - Any error messages or links to relevant files
 - The outcome you’re hoping to achieve
 
-We usually reply within **2–3 business days**.
-
-## What can we help with?
+## I'd love to hear from you.
 
 - Home lab planning and hardware recommendations
 - Networking, servers, storage, and virtualization
@@ -27,26 +25,23 @@ We usually reply within **2–3 business days**.
 - Article feedback and topic suggestions
 - Workshops, partnerships, and collaboration inquiries
 
-## Before you send a message
+## Topics I cover
 
-You may find an answer more quickly in our existing guides and documentation. Include relevant details and remove passwords, private keys, or other sensitive information from screenshots and messages.
+-Home lab planning and hardware recommendations
+-Networking, servers, storage, and virtualization
+-Synology NAS systems
+-Docker and self-hosting
+-Linux Mint and Linux troubleshooting
+-Tailscale and remote access
+-Local AI and homelab experimentation
+-Article feedback and topic suggestions
 
-## Frequently asked questions
+## Passion
 
-### Can you help troubleshoot my setup?
-
-Yes. Share your configuration, the steps you have already tried, and the exact error you are seeing.
-
-### Do you accept topic suggestions?
-
-Absolutely. We welcome ideas for tutorials, reviews, comparisons, and homelab projects.
-
-### Are there partnership opportunities?
-
-Yes. Email us with a summary of your proposal, audience fit, and preferred timeline.
+- Homelab Advice is a personal website focused on practical experiences with home servers, self-hosting, Linux, local AI, and family IT.
 
 ---
 
 **Ready to get started?**  
-[Send us a message →](mailto:homelabadvice@gmail.com?subject=HomeLab%20Advice%20Inquiry)
+[Send a message →](mailto:homelabadvice@gmail.com?subject=HomeLab%20Advice%20Inquiry)
 
