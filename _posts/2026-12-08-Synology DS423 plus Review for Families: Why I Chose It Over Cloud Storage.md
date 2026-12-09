@@ -3,8 +3,11 @@ layout: post
 title: "Synology DS423+ Review for Families: Why I Chose It Over Cloud Storage"
 date: 2026-12-08
 categories: 
-- nas
-- synology
+- Synology
+tags:
+- NAS
+- DS423+
+- "family storage"
 ---
 
 ## No subscriptions, more ownership
