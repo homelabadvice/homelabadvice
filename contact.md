@@ -1,6 +1,7 @@
 ---
 title: "Contact Page"
 permalink: /contact/
+layout: single
 ---
 # Contact Homelab Advice
 
