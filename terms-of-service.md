@@ -1,6 +1,6 @@
 ---
 title: "Terms of Service" 
-permalink: /terms/ 
+permalink: /terms-of-service/ 
 layout: single
 ---
 Terms of Service
