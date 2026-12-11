@@ -8,11 +8,5 @@ main:
   - title: "Guides"
     url: /guides/
 
-  - title: "Contact"
-    url: /contact/ 
-
   - title: "About"
     url: /about/  
-
-  - title: "RSS"
-    url: /feed.xml
