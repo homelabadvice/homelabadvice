@@ -2,6 +2,7 @@
 layout: post
 title: "Synology DS423+ Review for Families: Why I Chose It Over Cloud Storage"
 date: 2026-12-08
+layout: single
 categories: 
 - Synology
 tags:
