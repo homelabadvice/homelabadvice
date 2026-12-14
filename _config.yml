@@ -14,8 +14,12 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
-comments:
-  provider: "cusdis"
+analytics:
+  provider: "google-gtag"
+  google:
+    tracking_id: "G-TL8WLX7XBW"
+    anonymize_ip: true
+
 
 author:
   name: "Homelab Advice"
